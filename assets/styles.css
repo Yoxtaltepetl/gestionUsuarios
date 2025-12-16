@@ -1,0 +1,39 @@
+/* Fondo oscuro moderno */
+body {
+    background: #0f2027; /* Fallback */
+    background: linear-gradient(to right, #2c5364, #203a43, #0f2027);
+    color: #e0e0e0;
+}
+
+/* Tarjetas (Cards) estilo Glassmorphism sutil */
+.card {
+    background: rgba(33, 37, 41, 0.85); /* Fondo oscuro semitransparente */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border-radius: 12px;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 1.5rem;
+}
+
+/* Botones personalizados */
+.btn-primary {
+    background-color: #3a7bd5;
+    border: none;
+}
+.btn-primary:hover {
+    background-color: #00d2ff;
+}
+
+/* Tablas en admin */
+.table-dark-custom {
+    background-color: rgba(0,0,0,0.3);
+    border-radius: 10px;
+    overflow: hidden;
+    color: white;
+}
